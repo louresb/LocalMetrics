@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # LocalMetrics
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)
