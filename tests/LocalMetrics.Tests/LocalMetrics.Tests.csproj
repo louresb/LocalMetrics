@@ -17,6 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <ProjectReference Include="../../src/LocalMetrics.App/LocalMetrics.App.csproj" />
     <ProjectReference Include="../../src/LocalMetrics.Core/LocalMetrics.Core.csproj" />
   </ItemGroup>
